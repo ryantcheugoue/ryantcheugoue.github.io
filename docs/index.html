@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ryan Tcheugoue, Lead Data &amp; AI Engineer</title>
+<meta name="description" content="Portfolio of Ryan Tcheugoue, Lead Data &amp; AI Engineer in Paris: machine learning, generative AI and cloud data platforms.">
+<meta property="og:type" content="website"><meta property="og:title" content="Ryan Tcheugoue, Lead Data &amp; AI Engineer"><meta property="og:description" content="Portfolio of Ryan Tcheugoue, Lead Data &amp; AI Engineer in Paris: machine learning, generative AI and cloud data platforms.">
+<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to content</a>
+<header class="band">
+  <nav><a href="#projects">Projects</a><a href="#career">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <button id="theme" type="button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><span>Dark mode</span></button>
+</header>
+<main>
+<section class="hero">
+  <div class="band intro"><div><h1>Ryan Tcheugoue</h1><p class="role">Lead Data &amp; AI Engineer, Paris</p></div>
+  <div><p>I design, build and maintain data solutions end to end, from the cloud pipeline to the model in production. I currently work at Orange Business.</p><p class="act"><a class="btn" href="#projects">See the projects</a><a class="btn line" href="mailto:ryantcheugoue@gmail.com">Email me</a></p></div></div>
+  <svg class="map wide" viewBox="0 0 1200 400" role="img" aria-label="Career drawn as a metro map: Groupe Renault in 2018, Devoteam in 2021, Orange Business since 2022, where an AI line joins the data line. In parallel, La Mater from 2020 to 2024.">
+    <path class="l amber" d="M228 318H852"/><path class="l blue" d="M578 205L678 105H1210"/><path class="l red" d="M72 105H222L322 205H1210"/>
+    <circle class="stop" cx="72" cy="105" r="12"/><circle class="stop" cx="228" cy="318" r="12"/><circle class="stop" cx="852" cy="318" r="12"/><circle class="stop" cx="354" cy="205" r="12"/><circle class="stop" cx="578" cy="205" r="17"/>
+    <text class="n" x="60" y="54">Groupe Renault</text><text x="60" y="78">2018</text>
+    <text class="n" x="342" y="248">Devoteam</text><text x="342" y="272">2021</text>
+    <text class="n" x="562" y="248">Orange Business</text><text x="562" y="272">2022</text>
+    <text class="n" x="216" y="361">La Mater</text><text x="216" y="385">2020, cofounder</text><text x="832" y="361">2024</text>
+    <text class="n tb" x="690" y="82">AI and machine learning</text><text class="n tr" x="800" y="182">Data engineering</text></svg><svg class="map tall" viewBox="0 0 360 500" role="img" aria-label="Career drawn as a metro map: Groupe Renault in 2018, Devoteam in 2021, Orange Business since 2022, where an AI line joins the data line. In parallel, La Mater from 2020 to 2024.">
+    <path class="l amber" d="M322 102V392"/><path class="l blue" d="M32 262L82 312V510"/><path class="l red" d="M32 30V510"/>
+    <circle class="stop" cx="32" cy="30" r="12"/><circle class="stop" cx="322" cy="102" r="12"/><circle class="stop" cx="322" cy="392" r="12"/><circle class="stop" cx="32" cy="160" r="12"/><circle class="stop" cx="32" cy="262" r="17"/>
+    <text class="n" x="60" y="29">Groupe Renault</text><text x="60" y="48">2018</text>
+    <text class="n" x="300" y="101" text-anchor="end">La Mater</text><text x="300" y="120" text-anchor="end">2020</text><text x="300" y="397" text-anchor="end">2024</text>
+    <text class="n" x="60" y="159">Devoteam</text><text x="60" y="178">2021</text>
+    <text class="n" x="66" y="254">Orange Business</text><text x="66" y="273">2022</text>
+    <text class="n tr" x="52" y="98">Data engineering</text><text class="n tb" x="102" y="450">AI and machine learning</text></svg>
+</section>
+<section class="band fill blue" id="projects">
+  <p class="org">Orange Business</p><h2>Spotting at‑risk customers before they leave</h2><p class="lead">I built four machine learning models that identify customers likely to leave, so marketing teams can act in time.</p>
+  <div class="parts"><div><h3>The need</h3><p>Know which customers are at risk of churning, and focus retention efforts on them.</p></div><div><h3>The approach</h3><p>One model per customer family, following the customer segmentation. An MLOps layer monitors the models and raises an alert when their performance declines.</p></div><div><h3>How it is used</h3><p>Marketing teams use the score to make offers to at‑risk customers and retain them.</p></div></div>
+  <dl class="stats"><div><dt>less churn</dt><dd>≈ 30%</dd></div><div><dt>better performance than the previous model</dt><dd>10–40%</dd></div><div><dt>faster to flag a declining model</dt><dd>30×</dd></div></dl>
+</section>
+<section class="band ai"><h2>Generative AI at work</h2><div class="two"><article><p class="org">Orange Business</p><h3>Measuring how visible a company is in AI answers</h3><p>For a given question, this generative engine optimization (GEO) prototype evaluates how a company appears in the answers AI models give, and how often it is cited. OpenRouter makes it possible to query multiple models. I built it and took it to production.</p><ul class="tags"><li>GEO / LLMO</li><li>LangChain</li><li>OpenRouter</li></ul></article><article><p class="org">Orange Business</p><h3>Understanding customer dissatisfaction</h3><p>I use generative AI models to identify the causes of customer dissatisfaction and classify them.</p><ul class="tags"><li>GenAI</li><li>Classification</li></ul></article></div></section>
+<section class="band data"><h2>Faster, cheaper data platforms</h2><article class="split"><div><p class="org">Devoteam</p><h3>From Teradata and Hadoop to BigQuery</h3><p>Moved processing to BigQuery, with automated pipelines over terabytes of data and secure sharing used by hundreds of people.</p><ul class="tags"><li>BigQuery</li><li>Cloud Functions</li><li>Shell</li><li>IAM</li></ul></div><div class="bars"><p>Run time</p>
+    <div class="row"><span>Before</span><i style="width:100%"></i></div>
+    <div class="row now"><span>After</span><i style="width:15%"></i></div>
+    <p class="big">−85% <small>at best</small></p></div></article><article class="split"><div><p class="org">Orange Business</p><h3>Reliable data at a lower cost</h3><p>Data integration into BigQuery, quality tests with dbt, optimised pipelines, and resources, alerts and access rights managed with Terraform.</p><ul class="tags"><li>BigQuery</li><li>dbt</li><li>Terraform</li></ul></div><div class="bars"><p>Task cost</p>
+    <div class="row"><span>Before</span><i style="width:100%"></i></div>
+    <div class="row now"><span>After</span><i style="width:45%"></i></div>
+    <p class="big">−55% <small>at best</small></p></div></article><article class=""><div><p class="org">Devoteam</p><h3>Architecture for geospatial data</h3><p>Designed and built an architecture that transforms geospatial data and loads it into a data warehouse.</p><ul class="tags"><li>Python</li><li>Cloud SDK</li><li>Cloud Storage</li></ul></div></article></section>
+<section class="band fill amber"><div class="two"><div><p class="org">La Mater, Inc.</p><h2>Cofounding a company and building its data foundation</h2><p class="lead">I designed and set up the company’s data architecture on AWS, and built APIs to retrieve data.</p></div>
+  <p class="huge"><b>Over 20</b>projects managed, up to 4 at once</p></div></section>
+<section class="band" id="career"><h2>Experience</h2><ol class="jobs"><li class="blue"><p class="when">Since October 2022</p><div><h3>Orange Business</h3><p class="org">Lead Data &amp; AI Engineer, La Défense</p><p>Machine learning models, MLOps, generative AI and a data platform on BigQuery.</p></div></li><li class="red"><p class="when">January 2021 to September 2022</p><div><h3>Devoteam</h3><p class="org">Big Data Consultant, Lille</p><p>Migration to BigQuery, geospatial data, access management, and SQL and R analyses for business users and data scientists.</p></div></li><li class="amber"><p class="when">January 2020 to December 2024</p><div><h3>La Mater, Inc.</h3><p class="org">Cofounder</p><p>Data architecture on AWS, APIs and project management.</p></div></li><li class="red"><p class="when">October 2018 to October 2020</p><div><h3>Groupe Renault</h3><p class="org">Data Engineer / Analyst, Le Plessis-Robinson</p><p>Data ingestion and transformation with Spark, monitoring, alerting, quality tests and business dashboards.</p></div></li></ol></section>
+<section class="band" id="education"><h2>Education</h2><ol class="jobs"><li class="green"><div><h3>Engineering degree, Big Data specialisation</h3><p class="org">ESIGELEC</p></div></li></ol></section>
+<section class="band" id="skills"><h2>Skills</h2><dl class="skills"><div><dt>AI</dt><dd>GenAI, LangChain, LangGraph, OpenAI API, MLOps</dd></div><div><dt>Data</dt><dd>SQL, dbt, Dataform, Airflow, Spark, Hadoop, Snowflake, ETL</dd></div><div><dt>Cloud and infrastructure</dt><dd>GCP, AWS, Terraform, Docker, Linux</dd></div><div><dt>Development</dt><dd>Python, FastAPI, Git</dd></div><div><dt>Languages</dt><dd>French, English</dd></div><div><dt>Outside work</dt><dd>Basketball, martial arts, running, reading</dd></div></dl></section>
+</main>
+<footer class="band fill red" id="contact"><h2>Hiring, or planning a data project? Let’s talk.</h2><p class="links"><a href="mailto:ryantcheugoue@gmail.com">Email</a><a href="https://www.linkedin.com/in/ryan-tcheugoue">LinkedIn</a></p></footer>
+<script src="theme.js"></script>
+</body></html>
