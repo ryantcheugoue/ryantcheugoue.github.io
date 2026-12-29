@@ -127,7 +127,7 @@ export const data = [
 export const venture = {
   org: "La Mater, Inc.",
   title: "Launching a grocery delivery service in Cameroon",
-  text: "I launched La Mater with friends, and it has grown to a team of 18 employees working in delivery and software development. I led the data team of 4 people and managed product development across mobile and web. I also designed the company’s data architecture on AWS, built APIs to retrieve data, and developed a blog generation tool using GPT-4.",
+  text: "I launched La Mater with friends, and it grew to a team of 18 employees working in delivery and software development. I led the data team of 4 people and managed product development across mobile and web. I also designed the company’s data architecture on AWS, built APIs to retrieve data, and developed a blog generation tool using GPT-4.",
   stat: [
     "Over 20",
     "projects managed, up to 4 at once"
@@ -167,7 +167,7 @@ export const jobs = [
     when: "January 2020 to December 2024",
     text: "Grocery delivery service in Cameroon. Data architecture on AWS, APIs, and project and product management.",
     details: [
-      "Launched a grocery delivery service in Cameroon with friends. It has grown to a team of 18 employees working in delivery and software development.",
+      "Launched a grocery delivery service in Cameroon with friends. It grew to a team of 18 employees working in delivery and software development.",
       "Led the data team of 4 people.",
       "Managed product development and features across mobile and web, to give clients the best possible experience.",
       "Designed and set up the company’s data architecture on AWS.",
