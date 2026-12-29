@@ -167,7 +167,6 @@ export const jobs = [
     when: "January 2020 to December 2024",
     text: "Grocery delivery service in Cameroon. Data architecture on AWS, APIs, and project and product management.",
     details: [
-      "Launched a grocery delivery service in Cameroon with friends. It grew to a team of 18 employees working in delivery and software development.",
       "Led the data team of 4 people.",
       "Managed product development and features across mobile and web, to give clients the best possible experience.",
       "Designed and set up the company’s data architecture on AWS.",
