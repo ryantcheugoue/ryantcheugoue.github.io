@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ryan Tcheugoue, Lead Data &amp; AI Engineer</title>
-<meta name="description" content="Portfolio of Ryan Tcheugoue, Lead Data &amp; AI Engineer in Paris: machine learning, generative AI and cloud data platforms.">
-<meta property="og:type" content="website"><meta property="og:title" content="Ryan Tcheugoue, Lead Data &amp; AI Engineer"><meta property="og:description" content="Portfolio of Ryan Tcheugoue, Lead Data &amp; AI Engineer in Paris: machine learning, generative AI and cloud data platforms.">
-<script>try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+<title>Ryan Tcheugoue, Data &amp; AI Engineer</title>
+<meta name="description" content="Portfolio of Ryan Tcheugoue, Data &amp; AI Engineer in Paris: machine learning, generative AI and cloud data platforms.">
+<meta property="og:type" content="website"><meta property="og:title" content="Ryan Tcheugoue, Data &amp; AI Engineer"><meta property="og:description" content="Portfolio of Ryan Tcheugoue, Data &amp; AI Engineer in Paris: machine learning, generative AI and cloud data platforms.">
+<script>document.documentElement.classList.add('js');try{const t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch{}</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
@@ -14,48 +14,85 @@
 <body>
 <a class="skip" href="#projects">Skip to content</a>
 <header class="band">
-  <nav><a href="#projects">Projects</a><a href="#career">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+  <button id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><i></i></button>
+  <nav id="nav"><a href="#projects">Projects</a><a href="#career">Experience</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#outside">Outside work</a><a href="#contact">Contact</a></nav>
   <button id="theme" type="button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg><span>Dark mode</span></button>
 </header>
 <main>
 <section class="hero">
-  <div class="band intro"><div><h1>Ryan Tcheugoue</h1><p class="role">Lead Data &amp; AI Engineer, Paris</p></div>
+  <div class="band intro"><div><h1>Ryan Tcheugoue</h1><p class="role">Data &amp; AI Engineer, Paris</p></div>
   <div><p>I design, build and maintain data solutions end to end, from the cloud pipeline to the model in production. I currently work at Orange Business.</p><p class="act"><a class="btn" href="#projects">See the projects</a><a class="btn line" href="mailto:ryantcheugoue@gmail.com">Email me</a></p></div></div>
-  <svg class="map wide" viewBox="0 0 1200 400" role="img" aria-label="Career drawn as a metro map: Groupe Renault in 2018, Devoteam in 2021, Orange Business since 2022, where an AI line joins the data line. In parallel, La Mater from 2020 to 2024.">
-    <path class="l amber" d="M228 318H852"/><path class="l blue" d="M578 205L678 105H1210"/><path class="l red" d="M72 105H222L322 205H1210"/>
-    <circle class="stop" cx="72" cy="105" r="12"/><circle class="stop" cx="228" cy="318" r="12"/><circle class="stop" cx="852" cy="318" r="12"/><circle class="stop" cx="354" cy="205" r="12"/><circle class="stop" cx="578" cy="205" r="17"/>
-    <text class="n" x="60" y="54">Groupe Renault</text><text x="60" y="78">2018</text>
-    <text class="n" x="342" y="248">Devoteam</text><text x="342" y="272">2021</text>
-    <text class="n" x="562" y="248">Orange Business</text><text x="562" y="272">2022</text>
-    <text class="n" x="216" y="361">La Mater</text><text x="216" y="385">2020, cofounder</text><text x="832" y="361">2024</text>
-    <text class="n tb" x="690" y="82">AI and machine learning</text><text class="n tr" x="800" y="182">Data engineering</text></svg><svg class="map tall" viewBox="0 0 360 500" role="img" aria-label="Career drawn as a metro map: Groupe Renault in 2018, Devoteam in 2021, Orange Business since 2022, where an AI line joins the data line. In parallel, La Mater from 2020 to 2024.">
-    <path class="l amber" d="M322 102V392"/><path class="l blue" d="M32 262L82 312V510"/><path class="l red" d="M32 30V510"/>
-    <circle class="stop" cx="32" cy="30" r="12"/><circle class="stop" cx="322" cy="102" r="12"/><circle class="stop" cx="322" cy="392" r="12"/><circle class="stop" cx="32" cy="160" r="12"/><circle class="stop" cx="32" cy="262" r="17"/>
-    <text class="n" x="60" y="29">Groupe Renault</text><text x="60" y="48">2018</text>
-    <text class="n" x="300" y="101" text-anchor="end">La Mater</text><text x="300" y="120" text-anchor="end">2020</text><text x="300" y="397" text-anchor="end">2024</text>
-    <text class="n" x="60" y="159">Devoteam</text><text x="60" y="178">2021</text>
-    <text class="n" x="66" y="254">Orange Business</text><text x="66" y="273">2022</text>
-    <text class="n tr" x="52" y="98">Data engineering</text><text class="n tb" x="102" y="450">AI and machine learning</text></svg>
+  <p class="hint">Select a stop to see what I did there.</p>
+  <svg class="map wide" viewBox="0 0 1200 425" role="group" aria-label="Career drawn as a metro map: Groupe Renault in 2018, Devoteam in 2021, Orange Business since 2022, where an AI line joins the data line. In parallel, La Mater from 2020 to 2024.">
+    <path class="l amber" d="M228 345H852"/><path class="l blue" d="M578 205L678 105H1210"/><path class="l red" d="M72 105H222L322 205H1210"/><circle class="stop" cx="852" cy="345" r="12"/>
+    <a class="station" href="#job-renault" data-job="renault"><title>Groupe Renault, details</title>
+      <rect class="hit" x="48" y="30" width="178" height="99" rx="8"/>
+      <circle class="stop" cx="72" cy="105" r="12"/>
+      <text class="n" x="60" y="54">Groupe Renault</text><text x="60" y="78">2018</text></a>
+    <a class="station" href="#job-devoteam" data-job="devoteam"><title>Devoteam, details</title>
+      <rect class="hit" x="330" y="181" width="123" height="101" rx="8"/>
+      <circle class="stop" cx="354" cy="205" r="12"/>
+      <text class="n" x="342" y="248">Devoteam</text><text x="342" y="272">2021</text></a>
+    <a class="station" href="#job-orange" data-job="orange"><title>Orange Business, details</title>
+      <rect class="hit" x="554" y="181" width="186" height="101" rx="8"/>
+      <circle class="stop" cx="578" cy="205" r="17"/>
+      <text class="n" x="562" y="248">Orange Business</text><text x="562" y="272">2022</text></a>
+    <a class="station" href="#job-lamater" data-job="lamater"><title>La Mater, details</title>
+      <rect class="hit" x="204" y="321" width="110" height="101" rx="8"/>
+      <circle class="stop" cx="228" cy="345" r="12"/>
+      <text class="n" x="216" y="388">La Mater</text><text x="216" y="412">2020</text></a><text x="832" y="388">2024</text>
+    <g text-anchor="middle"><text class="n tb" x="939" y="82">AI and machine learning</text><text class="n tr" x="939" y="182">Data engineering</text><text class="n ta" x="540" y="322">Entrepreneurship</text></g></svg><svg class="map tall" viewBox="0 0 360 500" role="group" aria-label="Career drawn as a metro map: Groupe Renault in 2018, Devoteam in 2021, Orange Business since 2022, where an AI line joins the data line. In parallel, La Mater from 2020 to 2024.">
+    <path class="l amber" d="M322 102V392"/><path class="l blue" d="M32 262L82 312V510"/><path class="l red" d="M32 30V510"/><circle class="stop" cx="322" cy="392" r="12"/>
+    <a class="station" href="#job-renault" data-job="renault"><title>Groupe Renault, details</title>
+      <rect class="hit" x="8" y="5" width="180" height="53" rx="8"/>
+      <circle class="stop" cx="32" cy="30" r="12"/>
+      <text class="n" x="60" y="29">Groupe Renault</text><text x="60" y="48">2018</text></a>
+    <a class="station" href="#job-lamater" data-job="lamater"><title>La Mater, details</title>
+      <rect class="hit" x="224" y="77" width="122" height="53" rx="8"/>
+      <circle class="stop" cx="322" cy="102" r="12"/>
+      <text class="n" x="300" y="101" text-anchor="end">La Mater</text><text x="300" y="120" text-anchor="end">2020</text></a><text x="300" y="397" text-anchor="end">2024</text>
+    <a class="station" href="#job-devoteam" data-job="devoteam"><title>Devoteam, details</title>
+      <rect class="hit" x="8" y="135" width="138" height="53" rx="8"/>
+      <circle class="stop" cx="32" cy="160" r="12"/>
+      <text class="n" x="60" y="159">Devoteam</text><text x="60" y="178">2021</text></a>
+    <a class="station" href="#job-orange" data-job="orange"><title>Orange Business, details</title>
+      <rect class="hit" x="8" y="230" width="194" height="56" rx="8"/>
+      <circle class="stop" cx="32" cy="262" r="17"/>
+      <text class="n" x="66" y="254">Orange Business</text><text x="66" y="273">2022</text></a>
+    <text class="n tr" x="52" y="98">Data engineering</text><text class="n tb" x="102" y="450">AI and machine learning</text><text class="n ta" x="302" y="216" text-anchor="end">Entrepreneurship</text></svg>
 </section>
 <section class="band fill blue" id="projects">
   <p class="org">Orange Business</p><h2>Spotting at‑risk customers before they leave</h2><p class="lead">I built four machine learning models that identify customers likely to leave, so marketing teams can act in time.</p>
   <div class="parts"><div><h3>The need</h3><p>Know which customers are at risk of churning, and focus retention efforts on them.</p></div><div><h3>The approach</h3><p>One model per customer family, following the customer segmentation. An MLOps layer monitors the models and raises an alert when their performance declines.</p></div><div><h3>How it is used</h3><p>Marketing teams use the score to make offers to at‑risk customers and retain them.</p></div></div>
-  <dl class="stats"><div><dt>less churn</dt><dd>≈ 30%</dd></div><div><dt>better performance than the previous model</dt><dd>10–40%</dd></div><div><dt>faster to flag a declining model</dt><dd>30×</dd></div></dl>
+  <dl class="stats"><div><dt>less churn</dt><dd>≈ 30%</dd></div><div><dt>better performance than the previous model</dt><dd>10 – 40%</dd></div><div><dt>faster to flag a declining model</dt><dd>30×</dd></div></dl>
 </section>
-<section class="band ai"><h2>Generative AI at work</h2><div class="two"><article><p class="org">Orange Business</p><h3>Measuring how visible a company is in AI answers</h3><p>For a given question, this generative engine optimization (GEO) prototype evaluates how a company appears in the answers AI models give, and how often it is cited. OpenRouter makes it possible to query multiple models. I built it and took it to production.</p><ul class="tags"><li>GEO / LLMO</li><li>LangChain</li><li>OpenRouter</li></ul></article><article><p class="org">Orange Business</p><h3>Understanding customer dissatisfaction</h3><p>I use generative AI models to identify the causes of customer dissatisfaction and classify them.</p><ul class="tags"><li>GenAI</li><li>Classification</li></ul></article></div></section>
-<section class="band data"><h2>Faster, cheaper data platforms</h2><article class="split"><div><p class="org">Devoteam</p><h3>From Teradata and Hadoop to BigQuery</h3><p>Moved processing to BigQuery, with automated pipelines over terabytes of data and secure sharing used by hundreds of people.</p><ul class="tags"><li>BigQuery</li><li>Cloud Functions</li><li>Shell</li><li>IAM</li></ul></div><div class="bars"><p>Run time</p>
+<section class="band ai"><h2>Generative AI at work</h2><div class="two"><article><p class="org">Orange Business</p><h3>Measuring how visible a company is in AI answers</h3><p>For a given question, this generative engine optimization (GEO) prototype evaluates how a company appears in the answers AI models give, and how often it is cited. OpenRouter makes it possible to query multiple models. I built it and took it to production.</p><ul class="tags"><li>GEO / LLMO</li><li>Python</li><li>LangChain</li><li>OpenRouter</li><li>Firebase</li><li>FastAPI</li><li>Cloud Run</li></ul></article><article><p class="org">Orange Business</p><h3>Understanding customer dissatisfaction</h3><p>I use generative AI models to identify the causes of customer dissatisfaction and classify them.</p><ul class="tags"><li>GenAI</li><li>Classification</li><li>Python</li><li>Gemini</li><li>GPT</li><li>Vertex AI</li><li>Cloud Run</li><li>Cloud Storage</li></ul></article></div></section>
+<section class="band data"><h2>Faster, cheaper data platforms</h2><article class="split"><div><p class="org">Devoteam</p><h3>From Teradata and Hadoop to BigQuery</h3><p>Moved processing to BigQuery, with automated pipelines over terabytes of data and secure sharing used by hundreds of people.</p><ul class="tags"><li>BigQuery</li><li>Cloud Functions</li><li>Shell</li><li>IAM</li><li>Cloud Storage</li><li>SQL</li></ul></div><div class="bars"><p>Run time</p>
     <div class="row"><span>Before</span><i style="width:100%"></i></div>
     <div class="row now"><span>After</span><i style="width:15%"></i></div>
-    <p class="big">−85% <small>at best</small></p></div></article><article class="split"><div><p class="org">Orange Business</p><h3>Reliable data at a lower cost</h3><p>Data integration into BigQuery, quality tests with dbt, optimised pipelines, and resources, alerts and access rights managed with Terraform.</p><ul class="tags"><li>BigQuery</li><li>dbt</li><li>Terraform</li></ul></div><div class="bars"><p>Task cost</p>
+    <p class="big">−85% <small>at best</small></p></div></article><article class="split"><div><p class="org">Orange Business</p><h3>Reliable data at a lower cost</h3><p>Data integration into BigQuery, quality tests with dbt, optimised pipelines, and resources, alerts and access rights managed with Terraform.</p><ul class="tags"><li>BigQuery</li><li>dbt</li><li>Terraform</li><li>Cloud Run</li><li>Cloud Storage</li></ul></div><div class="bars"><p>Task cost</p>
     <div class="row"><span>Before</span><i style="width:100%"></i></div>
     <div class="row now"><span>After</span><i style="width:45%"></i></div>
-    <p class="big">−55% <small>at best</small></p></div></article><article class=""><div><p class="org">Devoteam</p><h3>Architecture for geospatial data</h3><p>Designed and built an architecture that transforms geospatial data and loads it into a data warehouse.</p><ul class="tags"><li>Python</li><li>Cloud SDK</li><li>Cloud Storage</li></ul></div></article></section>
-<section class="band fill amber"><div class="two"><div><p class="org">La Mater, Inc.</p><h2>Cofounding a company and building its data foundation</h2><p class="lead">I designed and set up the company’s data architecture on AWS, and built APIs to retrieve data.</p></div>
+    <p class="big">−55% <small>at best</small></p></div></article><article class="split"><div><p class="org">Orange Business</p><h3>Moving 13 websites from GA3 to GA4</h3><p>I migrated the tracking of 13 websites to Google Analytics 4 on my own, with no break in reporting. GA3 is organised around sessions and GA4 around events, so I built an ingestion job to bring every event into BigQuery, then aggregated the events into a data model similar to the GA3 one.</p><ul class="tags"><li>GA4</li><li>Pub/Sub</li><li>BigQuery</li><li>Dataform</li><li>Workflows</li></ul></div><ol class="flow"><li><b>13 websites</b>GA4 events</li><li><b>Pub/Sub</b>event ingestion</li><li><b>BigQuery</b>all events stored</li><li><b>Dataform and Workflows</b>events aggregated into a GA3-like model</li><li><b>Reports</b>the same as before the migration</li></ol></article><article class=""><div><p class="org">Devoteam</p><h3>Architecture for geospatial data</h3><p>Designed and built an architecture that transforms geospatial data and loads it into a data warehouse.</p><ul class="tags"><li>Python</li><li>Cloud SDK</li><li>Cloud Storage</li><li>BigQuery</li></ul></div></article></section>
+<section class="band fill amber"><div class="two"><div><p class="org">La Mater, Inc.</p><h2>Cofounding a company and building its data foundation</h2><p class="lead">I led the data team of 4 people and managed product development across mobile and web. I also designed the company’s data architecture on AWS, built APIs to retrieve data, and developed a blog generation tool using GPT-4.</p></div>
   <p class="huge"><b>Over 20</b>projects managed, up to 4 at once</p></div></section>
-<section class="band" id="career"><h2>Experience</h2><ol class="jobs"><li class="blue"><p class="when">Since October 2022</p><div><h3>Orange Business</h3><p class="org">Lead Data &amp; AI Engineer, La Défense</p><p>Machine learning models, MLOps, generative AI and a data platform on BigQuery.</p></div></li><li class="red"><p class="when">January 2021 to September 2022</p><div><h3>Devoteam</h3><p class="org">Big Data Consultant, Lille</p><p>Migration to BigQuery, geospatial data, access management, and SQL and R analyses for business users and data scientists.</p></div></li><li class="amber"><p class="when">January 2020 to December 2024</p><div><h3>La Mater, Inc.</h3><p class="org">Cofounder</p><p>Data architecture on AWS, APIs and project management.</p></div></li><li class="red"><p class="when">October 2018 to October 2020</p><div><h3>Groupe Renault</h3><p class="org">Data Engineer / Analyst, Le Plessis-Robinson</p><p>Data ingestion and transformation with Spark, monitoring, alerting, quality tests and business dashboards.</p></div></li></ol></section>
+<section class="band" id="career"><h2>Experience</h2><ol class="jobs"><li class="blue" id="job-orange"><p class="when">Since October 2022</p><div><h3>Orange Business</h3><p class="org">Lead Data &amp; AI Engineer, La Défense</p><p>Machine learning models, MLOps, generative AI, data platforms on BigQuery, and the migration from Google Analytics 3 to GA4.</p></div></li><li class="red" id="job-devoteam"><p class="when">January 2021 to September 2022</p><div><h3>Devoteam</h3><p class="org">Big Data Consultant, Lille</p><p>Migration to BigQuery, geospatial data, access management, and SQL and R analyses for business users and data scientists.</p></div></li><li class="amber" id="job-lamater"><p class="when">January 2020 to December 2024</p><div><h3>La Mater, Inc.</h3><p class="org">Cofounder</p><p>Data architecture on AWS, APIs, and project and product management.</p></div></li><li class="red" id="job-renault"><p class="when">October 2018 to October 2020</p><div><h3>Groupe Renault</h3><p class="org">Data Engineer, Le Plessis-Robinson</p><p>Data ingestion and transformation with Spark, monitoring, alerting, quality tests and business dashboards.</p></div></li></ol></section>
 <section class="band" id="education"><h2>Education</h2><ol class="jobs"><li class="green"><div><h3>Engineering degree, Big Data specialisation</h3><p class="org">ESIGELEC</p></div></li></ol></section>
-<section class="band" id="skills"><h2>Skills</h2><dl class="skills"><div><dt>AI</dt><dd>GenAI, LangChain, LangGraph, OpenAI API, MLOps</dd></div><div><dt>Data</dt><dd>SQL, dbt, Dataform, Airflow, Spark, Hadoop, Snowflake, ETL</dd></div><div><dt>Cloud and infrastructure</dt><dd>GCP, AWS, Terraform, Docker, Linux</dd></div><div><dt>Development</dt><dd>Python, FastAPI, Git</dd></div><div><dt>Languages</dt><dd>French, English</dd></div><div><dt>Outside work</dt><dd>Basketball, martial arts, running, reading</dd></div></dl></section>
+<section class="band" id="skills"><h2>Skills</h2><dl class="skills"><div><dt>AI</dt><dd>GenAI, LangChain, LangGraph, OpenAI API, Gemini, Vertex AI, MLOps</dd></div><div><dt>Data</dt><dd>SQL, BigQuery, Pub/Sub, dbt, Dataform, Airflow, Spark, Hadoop, Snowflake, ETL</dd></div><div><dt>Cloud and infrastructure</dt><dd>GCP, Cloud Run, Firebase, AWS, Terraform, Docker, Linux</dd></div><div><dt>Development</dt><dd>Python, FastAPI, Git</dd></div><div><dt>Languages</dt><dd>French, English</dd></div></dl></section>
+<section class="band" id="outside"><h2>Outside work</h2><ul class="outside"><li>Basketball</li><li>Padel</li><li>Martial arts</li><li>Running</li><li>Reading</li></ul></section>
 </main>
 <footer class="band fill red" id="contact"><h2>Hiring, or planning a data project? Let’s talk.</h2><p class="links"><a href="mailto:ryantcheugoue@gmail.com">Email</a><a href="https://www.linkedin.com/in/ryan-tcheugoue">LinkedIn</a></p></footer>
-<script src="theme.js"></script>
+<dialog class="blue" id="popup-orange" aria-labelledby="popup-orange-title"><div>
+    <h2 id="popup-orange-title">Orange Business</h2><p class="org">Lead Data &amp; AI Engineer, La Défense</p><p>Since October 2022</p>
+    <ul><li>Built four machine learning models that identify customers at risk of leaving, 10 to 40% better than the previous model, reducing churn by about 30%.</li><li>Set up MLOps monitoring that raises an alert 30 times faster when a model declines.</li><li>Built a prototype that measures how a company appears in AI answers, and took it to production.</li><li>Used generative AI models to identify and classify the causes of customer dissatisfaction.</li><li>Integrated data into BigQuery with dbt quality tests, and cut task costs by up to 55%.</li><li>Migrated the tracking of 13 websites from Google Analytics 3 (GA3) to GA4 single-handedly, with no break in reporting.</li><li>Managed resources, alerts and access rights with Terraform.</li></ul><form method="dialog"><button class="btn">Close</button></form></div></dialog>
+<dialog class="red" id="popup-devoteam" aria-labelledby="popup-devoteam-title"><div>
+    <h2 id="popup-devoteam-title">Devoteam</h2><p class="org">Big Data Consultant, Lille</p><p>January 2021 to September 2022</p>
+    <ul><li>Migrated processing from Teradata and Hadoop to BigQuery, cutting run time by up to 85%.</li><li>Built and automated pipelines from different sources with Shell and Cloud Functions, handling terabytes of data.</li><li>Designed and built an architecture to transform geospatial data and load it into a data warehouse.</li><li>Managed access rights for sharing data with other teams, used by hundreds of people.</li><li>Analysed data in SQL and R for business users and data scientists.</li></ul><form method="dialog"><button class="btn">Close</button></form></div></dialog>
+<dialog class="amber" id="popup-lamater" aria-labelledby="popup-lamater-title"><div>
+    <h2 id="popup-lamater-title">La Mater, Inc.</h2><p class="org">Cofounder</p><p>January 2020 to December 2024</p>
+    <ul><li>Led the data team of 4 people.</li><li>Managed product development and features across mobile and web, to give clients the best possible experience.</li><li>Designed and set up the company’s data architecture on AWS.</li><li>Developed APIs to retrieve data.</li><li>Developed a blog generation tool using GPT-4.</li><li>Managed over 20 projects, up to 4 at the same time.</li></ul><form method="dialog"><button class="btn">Close</button></form></div></dialog>
+<dialog class="red" id="popup-renault" aria-labelledby="popup-renault-title"><div>
+    <h2 id="popup-renault-title">Groupe Renault</h2><p class="org">Data Engineer, Le Plessis-Robinson</p><p>October 2018 to October 2020</p>
+    <ul><li>Developed data ingestion and transformation jobs with Spark.</li><li>Set up ingestion monitoring, alerting and data quality tests.</li><li>Built dashboards to present business data.</li></ul><form method="dialog"><button class="btn">Close</button></form></div></dialog>
+<script src="theme.js"></script><script src="menu.js"></script><script src="map.js"></script>
 </body></html>
