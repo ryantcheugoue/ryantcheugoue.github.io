@@ -201,7 +201,7 @@ export const skills = [
   ],
   [
     "Data",
-    "SQL, BigQuery, Pub/Sub, dbt, Dataform, Airflow, Spark, Hadoop, Snowflake, ETL"
+    "SQL, BigQuery, Pub/Sub, dbt, Dataform, Airflow, Spark, Hadoop, Snowflake, ETL, Power BI"
   ],
   [
     "Cloud and infrastructure",
